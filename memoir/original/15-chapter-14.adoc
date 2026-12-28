@@ -1,7 +1,7 @@
 == Chapter XIV.
 
 [.chapter-synopsis]
-* Extracts from, her last letters, and from some of those of her friends respecting her
+* Extracts from her last letters, and from some of those of her friends respecting her
 * Last illness
 * Death
 
@@ -12,7 +12,7 @@
 To J. and Katharine Backhouse
 
 [.signed-section-context-open]
-Birlingham, First month 21st, 1839.
+Birmingham, First month 21st, 1839.
 
 [.salutation]
 My very dear Relatives,
@@ -123,7 +123,7 @@ that when stamped on the tablet of the heart, is not easily effaced.
 This is love.
 This sweet token of union I believe we do gratefully
 accept and cherish as a precious boon,
-from the Author of all pure fellowship,
+from the Author of all pure fellowship.
 I am aware of divers obstacles to our personal intercourse, and I consider,
 with much tender feeling, thy domestic occupations,
 which claim the sacrifice of some gratifications;
@@ -200,7 +200,7 @@ I do desire gratefully to acknowledge the mercy that
 produces so much interest in what concerns my welfare.
 It is marvellous in my view; and in my present weak estate,
 I cleave to the Power that thus condescends to uphold me,
-and to spread the feeling of sympathy far and wide
+and to spread the feeling of sympathy far and wide.
 My bodily frame is in a very debilitated state;
 but when the cheering sun-beams break through the mist, I almost long to be in the air,
 and again to be privileged to meet my fellow-Christian professors,
@@ -395,7 +395,7 @@ soon after his return from his labours abroad, makes the following observations:
 [.embedded-content-document.letter]
 --
 
-"`In the course of conversation, she informed me,
+In the course of conversation, she informed me,
 that she had adopted the principles of total abstinence as regards intoxicating liquors;
 that, though on the first mention of the subject, she had doubted its propriety,
 yet on reflecting upon it, and considering the numbers led away into inebriety,
@@ -554,7 +554,7 @@ in which she sometimes addressed her friends in encouraging language; and on fir
 the 18th, she especially noticed the dear children in her ministry.
 The next day her medical attendant requested that she would remain in bed,
 with which she reluctantly complied.
-In deed, so unconscious was she of the extent of her own feebleness,
+Indeed, so unconscious was she of the extent of her own feebleness,
 that on the 21st she wished to be allowed to rise and to go to meeting,
 that she might sit with the few who were gathered,
 many being absent at the yearly meeting.
